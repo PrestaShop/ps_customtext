@@ -58,7 +58,7 @@ class Ps_Customtext extends Module implements WidgetInterface
         $this->displayName = $this->trans('Custom text block', [], 'Modules.Customtext.Admin');
         $this->description = $this->trans('Give your visitors extra information, display a customized block of content on your homepage.', [], 'Modules.Customtext.Admin');
 
-        $this->ps_versions_compliancy = ['min' => '1.7.5.0', 'max' => _PS_VERSION_];
+        $this->ps_versions_compliancy = ['min' => '8.2.0', 'max' => _PS_VERSION_];
 
         $this->templateFile = 'module:ps_customtext/ps_customtext.tpl';
     }
